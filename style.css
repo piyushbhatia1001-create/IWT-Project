@@ -1,4 +1,4 @@
-```css
+
 /* Basic Styling */
 
 * {
@@ -100,7 +100,7 @@ nav a:hover {
 }
 
 .get-btn:hover {
-    background-color: hotpink;
+    background-color: pink;
 }
 
 .hero-image {
